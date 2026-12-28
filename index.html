@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Denah Duduk Bus WoW SMP Bhakti Pertiwi 2027</title>
+<title>Denah Duduk Bus WOW SMP Bhakti Pertiwi 2027</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -130,7 +130,7 @@ html[data-theme="light"] .pesan-modal.sukses{color:#065F46}
 <img src="https://raw.githubusercontent.com/Mrdaybee/kumpulan-logo/main/logo-sekolah-smp-tajam.png" alt="Logo SMP Bhakti Pertiwi">
 <div>
 <div class="brand-title">SMP Bhakti Pertiwi</div>
-<div class="brand-sub">Denah Duduk Bus WoW</div>
+<div class="brand-sub">Denah Duduk Bus WOW</div>
 </div>
 </div>
 <button class="icon-btn" id="themeBtn" type="button" aria-label="Ganti tema terang gelap"><i class="fa-solid fa-sun"></i></button>
@@ -140,7 +140,7 @@ html[data-theme="light"] .pesan-modal.sukses{color:#065F46}
 <section class="hero">
 <img class="hero-logo" src="https://raw.githubusercontent.com/Mrdaybee/kumpulan-logo/main/logo-sekolah-smp-tajam.png" alt="Logo SMP Bhakti Pertiwi">
 <div><span class="eyebrow"><span class="eyebrow-dot"></span>Wonderful Observation Work 2027</span></div>
-<h1>DENAH DUDUK BUS WoW</h1>
+<h1>DENAH DUDUK BUS WOW</h1>
 <div class="sub">SMP Bhakti Pertiwi ke Bandung. Pilih bus atau cari nama untuk melihat nomor kursi.</div>
 <div class="tujuan"><span><i class="fa-solid fa-landmark"></i>1. Museum Asia Afrika</span><span><i class="fa-solid fa-mountain-sun"></i>2. Florawisata D'Castello</span></div>
 </section>
@@ -427,14 +427,14 @@ function unduhExcel(){
   const blob=zipSimpan([
     {name:"[Content_Types].xml",data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>`},
     {name:"_rels/.rels",data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`},
-    {name:"xl/workbook.xml",data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Denah Bus WoW" sheetId="1" r:id="rId1"/></sheets></workbook>`},
+    {name:"xl/workbook.xml",data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Denah Bus WOW" sheetId="1" r:id="rId1"/></sheets></workbook>`},
     {name:"xl/_rels/workbook.xml.rels",data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`},
     {name:"xl/styles.xml",data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" applyFont="1"/></cellXfs></styleSheet>`},
     {name:"xl/worksheets/sheet1.xml",data:sheet}
   ]);
   const a=document.createElement("a");
   a.href=URL.createObjectURL(blob);
-  a.download="Denah-Duduk-Bus-WoW-2027.xlsx";
+  a.download="Denah-Duduk-Bus-WOW-2027.xlsx";
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(()=>URL.revokeObjectURL(a.href),4000);
 }

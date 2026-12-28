@@ -1,6 +1,6 @@
-# Denah Duduk Bus WoW SMP Bhakti Pertiwi 2027
+# Denah Duduk Bus WOW SMP Bhakti Pertiwi 2027
 
-Dashboard denah duduk bus kegiatan WoW (Wonderful Observation Work) SMP Bhakti Pertiwi ke Bandung tahun 2027. Tujuan pertama Museum Asia Afrika, tujuan kedua Florawisata D'Castello.
+Dashboard denah duduk bus kegiatan WOW (Wonderful Observation Work) SMP Bhakti Pertiwi ke Bandung tahun 2027. Tujuan pertama Museum Asia Afrika, tujuan kedua Florawisata D'Castello.
 
 ## Akun yang dipakai
 
@@ -13,7 +13,7 @@ Semua memakai akun sekolah:
 
 ## Cara pasang database spreadsheet sekolah
 
-1. Login Google memakai akun sekolah, buat spreadsheet berjudul "Database Denah Bus WoW SMP Bhakti Pertiwi 2027".
+1. Login Google memakai akun sekolah, buat spreadsheet berjudul "Database Denah Bus WOW SMP Bhakti Pertiwi 2027".
 2. Buat tab bernama Peserta, lalu impor file database-peserta.csv ke tab itu. Kolomnya Bus, Kursi, Nama, Kelas, Status, Tulisan Asli, Catatan. Isinya 300 baris data, yaitu 5 bus kali 59 kursi ditambah TL tiap bus.
 3. Buat tab Petunjuk berisi cara edit, lihat petunjuk-database.txt.
 4. Bagikan spreadsheet dengan akses anyone with link sebagai reader, supaya dashboard murid bisa membaca data hidup. Murid tetap tidak bisa mengubah.
