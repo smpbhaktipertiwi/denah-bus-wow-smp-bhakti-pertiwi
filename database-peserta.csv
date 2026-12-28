@@ -203,7 +203,7 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 4,22,NAYLA PUTRI FEBRIANI,VIII.A,Terisi,Nayla Putri,
 4,23,,,Kosong,,
 4,24,AZHANA KEYRA ZAHRANI,VIII.C,Terisi,Keyra,
-4,25,,,Kosong,,
+4,25,Ms Intan,Guru,Guru,,"Guru pendamping, dipindah ke kursi 25 atas perintah user 28 Des 2026"
 4,26,AGUNG YAMOGUNA GEA,VIII.C,Terisi,Agung,
 4,27,EDWIN MOELIA YUDISTIRA,VIII.A,Terisi,Edwin,
 4,28,RONALDO SAMUEL LONTORIN,VIII.C,Terisi,Ronaldo,
@@ -222,7 +222,7 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 4,41,THERESA DELYMAYA BUTAR BUTAR,VIII.C,Terisi,Theresa,
 4,42,AZZAHRA NAYLA PUTRI,VIII.C,Terisi,Azzahra H.,"Dikonfirmasi user 28 Des 2026, ejaan nama lengkap mengikuti database siswa, nama yang sama juga ada di kursi 19"
 4,43,ALVINO PUTRA RAGIL,VIII.B,Terisi,Alvino,
-4,44,Ms Intan,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+4,44,,,Kosong,Guru,"Dikosongkan, Ms Intan pindah ke kursi 25 atas perintah user 28 Des 2026"
 4,45,,,Kosong,Guru,"Dikosongkan, Mr Elung pindah ke kursi 58 atas perintah user 28 Des 2026"
 4,46,REGINA DWI SYAFIRA,VIII.C,Terisi,Regina,
 4,47,MARISSA ANASTASYA,VIII.C,Terisi,Marisa,"Dikonfirmasi benar oleh user 28 Des 2026, nama yang sama juga ada di kursi 13"
