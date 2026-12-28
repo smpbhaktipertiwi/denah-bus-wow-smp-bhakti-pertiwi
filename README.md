@@ -1,6 +1,6 @@
 # Denah Duduk Bus WoW SMP Bhakti Pertiwi 2027
 
-Dashboard denah duduk bus kegiatan WoW (Wonderful Observation Work) SMP Bhakti Pertiwi ke Bandung tahun 2027. Tujuan pertama Museum Asia Afrika, tujuan kedua The Great Asia Afrika.
+Dashboard denah duduk bus kegiatan WoW (Wonderful Observation Work) SMP Bhakti Pertiwi ke Bandung tahun 2027. Tujuan pertama Museum Asia Afrika, tujuan kedua Florawisata D'Castello.
 
 ## Akun yang dipakai
 
