@@ -17,7 +17,7 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 1,16,NAYOTTAMA SULYSTYO WIBOWO,VII.C,Terisi,Nayotema,
 1,17,CHRISTIAN DILO LEONARDO SITINDAON,VII.C,Terisi,Dilo,
 1,18,,,Kosong,,
-1,19,,,Kosong,,
+1,19,Jams,Guru,Guru,,"Guru pendamping, diisi 28 Des 2026"
 1,20,AHMAD AUFAR LATIEF,VII.C,Terisi,A. Aufar,
 1,21,DAREEN SITOHANG,VII.C,Terisi,Dareen S.,
 1,22,FAZIL ZUMRONY,VII.C,Terisi,Fazil,
@@ -30,10 +30,10 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 1,29,INAYA AZMI ATHIFA,VII.C,Terisi,Inaya,
 1,30,MAHKOTA PRAMESTA HUFAIDA,VII.C,Terisi,Mahkota,
 1,31,JOHANCES PETRUS MANULLANG,VII.A,Terisi,Johances,
-1,32,,,Kosong,,
-1,33,Guru,,Guru,Guru,
-1,34,Guru,,Guru,Guru,
-1,35,Guru,,Guru,Guru,
+1,32,Rifki,Guru,Guru,,"Guru pendamping, diisi 28 Des 2026"
+1,33,Uswah,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+1,34,Amel,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+1,35,Jai,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
 1,36,REVAN SANGGA AJI,VII.A,Terisi,Revan,
 1,37,DHAREL AHZA SAKHI,VII.A,Terisi,Dharel,
 1,38,BUNGA SYAQUILA FADILLAH,VII.C,Terisi,Bunga,
@@ -59,9 +59,9 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 1,58,,,Kosong,,
 1,59,,,Kosong,,
 1,TL,,,Kosong,,
-2,1,Guru,,Guru,Guru,
-2,2,Guru,,Guru,Guru,
-2,3,,,Kosong,,
+2,1,Heri,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+2,2,Mitha,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+2,3,Andrean,Guru,Guru,,"Guru pendamping, diisi 28 Des 2026"
 2,4,REVAEL VERLANDIYANSYH,VII.A,Terisi,Revael V.,
 2,5,MUHAMAD RIZKY NURIDAN,VII.B,Terisi,Nuridan,
 2,6,FRANDO KRISTIANSEN DAMANIK,VII.B,Terisi,Frando,
@@ -96,9 +96,9 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 2,35,HAERU BALQIS ANANDA SAMUDRA,VII.A,Terisi,Haeru B.,
 2,36,FEBRIYANTI,VII.A,Terisi,Febriyanti,
 2,37,ALIKA NAYLA PUTRI,VII.A,Terisi,Alika,
-2,38,Guru,,Guru,Guru,
-2,39,Guru,,Guru,Guru,
-2,40,Guru,,Guru,Guru,
+2,38,Laila,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+2,39,Ibu Nining,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+2,40,Suci Wulandari,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
 2,41,ANJELI DWI APRILIYANTI,VII.A,Terisi,Anjeli,
 2,42,ALMIRA NURJANAH,VII.A,Terisi,Almira,
 2,43,,,Kosong,,
@@ -161,9 +161,9 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 3,40,RATU ASIH SETIANA,VIII.C,Terisi,Ratua,
 3,41,DIRA PUTRI ASYERAH SINAGA,VIII.B,Terisi,Dira Putri,
 3,42,AVIANI MARCHAHERA ROCHMALIKA,VIII.A,Terisi,Marcho,Dikonfirmasi benar oleh user 28 Des 2026
-3,43,Guru,,Guru,Guru,
-3,44,Guru,,Guru,Guru,
-3,45,Guru,,Guru,Guru,
+3,43,Emil,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+3,44,Putri,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+3,45,Rohimin,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
 3,46,JOUVLYN AQEELA ZHAFIRA,VIII.A,Terisi,Jouvlyn,
 3,47,ALIFHA RAHMADANTI,VIII.C,Terisi,Alifha,
 3,48,KEIKO SYANALA FISKA,VIII.C,Terisi,Keiko,
@@ -172,15 +172,15 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 3,51,SANJU SEBASTIAN SIANTURI,VIII.C,Terisi,Sanju,
 3,52,,,Kosong,,
 3,53,YOSEPH EPMIRANDO TANEO,VIII.B,Terisi,Yoseph,
-3,54,Guru,,Guru,Guru,
-3,55,Guru,,Guru,Guru,
+3,54,Gusti,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+3,55,Aji,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
 3,56,Guru,,Guru,Guru,
 3,57,,,Kosong,,
 3,58,,,Kosong,,
 3,59,,,Kosong,,
 3,TL,,,Kosong,,
-4,1,Guru,,Guru,Guru,
-4,2,Guru,,Guru,Guru,
+4,1,Ika,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+4,2,Najma,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
 4,3,YOGA PRATAMA,VIII.A,Terisi,Yoga,
 4,4,RIZKY ADITIYA RAMADAN,VIII.A,Terisi,Rama,"Dikonfirmasi user 28 Des 2026, ejaan nama lengkap mengikuti database siswa"
 4,5,RAGIL DIMAS SAPUTRA,VIII.A,Terisi,Ragil,
@@ -222,8 +222,8 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 4,41,THERESA DELYMAYA BUTAR BUTAR,VIII.C,Terisi,Theresa,
 4,42,AZZAHRA NAYLA PUTRI,VIII.C,Terisi,Azzahra H.,"Dikonfirmasi user 28 Des 2026, ejaan nama lengkap mengikuti database siswa, nama yang sama juga ada di kursi 19"
 4,43,ALVINO PUTRA RAGIL,VIII.B,Terisi,Alvino,
-4,44,Guru,,Guru,Guru,
-4,45,Guru,,Guru,Guru,
+4,44,Intan,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+4,45,Elung,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
 4,46,REGINA DWI SYAFIRA,VIII.C,Terisi,Regina,
 4,47,MARISSA ANASTASYA,VIII.C,Terisi,Marisa,"Dikonfirmasi benar oleh user 28 Des 2026, nama yang sama juga ada di kursi 13"
 4,48,RAFAEL MARYADI,VIII.B,Terisi,Rafael M.,
@@ -233,14 +233,14 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 4,52,ALZAIN GHALIB AMROE,VIII.B,Terisi,Al-zain,
 4,53,RIZKY BAYU NUGROHO,VIII.B,Terisi,Bayu,
 4,54,,,Kosong,,
-4,55,Guru,,Guru,Guru,
+4,55,Dayat,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
 4,56,Guru,,Guru,Guru,
 4,57,Guru,,Guru,Guru,
 4,58,,,Kosong,,
 4,59,,,Kosong,,
 4,TL,,,Kosong,,
-5,1,Guru,,Guru,Guru,
-5,2,Guru,,Guru,Guru,
+5,1,Ayu,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+5,2,Aas,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
 5,3,JHONES VERNANDO SIHOTANG,IX.A,Terisi,Jhones,
 5,4,SHAQUILLE ALVARO KURNIAWAN,IX.A,Terisi,Suage,Dikonfirmasi benar oleh user 28 Des 2026
 5,5,MUHAMMAD AZRIEL OKTAVIAN,IX.A,Terisi,Azriel,
@@ -281,8 +281,8 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 5,40,DANIEL SIMANULLANG,IX.A,Terisi,Daniel,
 5,41,WILLY NATHANAEL J SAMOSIR,IX.B,Terisi,Willy,
 5,42,MUHAMMAD NURFADILLAH,IX.B,Terisi,Fadil,Dikonfirmasi benar oleh user 28 Des 2026
-5,43,Guru,,Guru,Guru,
-5,44,Guru,,Guru,Guru,
+5,43,Rangga,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+5,44,Sahrul,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
 5,45,Guru,,Guru,Guru,
 5,46,CRISTINA OLIVIA SITOMPUL,IX.B,Terisi,Cristina,
 5,47,NISITA VEDA PRAMUDYA,IX.B,Terisi,Veda,
