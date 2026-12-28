@@ -1,0 +1,10 @@
+Petunjuk edit database Denah Bus WoW SMP Bhakti Pertiwi 2027
+1. Edit hanya tab Peserta. Satu baris adalah satu kursi: Bus 1 sampai 5, Kursi 1 sampai 59 dan TL.
+2. Kolom Nama dan Kelas yang tampil di dashboard murid. Contoh Kelas: VII.A, VIII.B, IX.A.
+3. Kolom Status isi salah satu: Terisi, Guru, Perlu Dicek, Kosong. Kursi kosong: Nama dan Kelas dikosongkan, Status Kosong.
+4. Kursi Guru: Nama isi Guru, Kelas kosong, Status Guru.
+5. Nama yang masih ragu: Status Perlu Dicek. Sesudah dipastikan, ubah Nama dan Kelas lalu Status menjadi Terisi.
+6. Tulisan Asli dan Catatan hanya untuk pengecekan admin, tidak wajib diubah.
+7. Jangan mengubah urutan baris, jangan menghapus baris, jangan mengubah judul kolom.
+8. Perubahan di sheet ini langsung tampil di dashboard sesudah halaman murid di-refresh, tanpa deploy ulang.
+9. Jangan memasukkan NISN ke sheet ini.
