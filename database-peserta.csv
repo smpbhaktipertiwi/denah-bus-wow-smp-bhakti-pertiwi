@@ -92,7 +92,7 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 2,31,SAFA MARZIYA AQEELA,VII.A,Terisi,Safa,
 2,32,DEYA PUSPITA HAYATI,VII.A,Terisi,Deya,
 2,33,ATHAYA MAVA ULMHA,VII.A,Terisi,Athaya,
-2,34,Raisa,,Perlu Dicek,Raisa,"Tertutup koreksi dan tidak ada nama Raisa lain di roster kelas VII; kandidat RAISYA SHAFWAH KHALILAH (VII.C, sudah di Bus 1 kursi 9) atau RAYSA EKA PUTRI (VII.B, sudah di Bus 2 kursi 13)"
+2,34,DISA HASNI ARDIN,VII.A,Terisi,Raisa,"Dikonfirmasi user 28 Des 2026, nama lengkap dari database siswa"
 2,35,HAERU BALQIS ANANDA SAMUDRA,VII.A,Terisi,Haeru B.,
 2,36,FEBRIYANTI,VII.A,Terisi,Febriyanti,
 2,37,ALIKA NAYLA PUTRI,VII.A,Terisi,Alika,
@@ -144,7 +144,7 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 3,23,SAHILLA ZAVINA,VIII.A,Terisi,Sahilla,
 3,24,MIA MAULIDA AZZAHRA,VIII.A,Terisi,Mia Maulida,
 3,25,ADENAYA AURELLIA KURNIA,VIII.A,Terisi,Adenaya,
-3,26,Alu T.,,Perlu Dicek,Alu T.,"Tulisan sulit dibaca, tidak ditemukan kandidat pasti di roster kelas VIII"
+3,26,REZKY AYU TYANDRI,VIII.A,Terisi,Alu T.,"Dikonfirmasi user 28 Des 2026 sebagai Ayu Triandri, ejaan nama lengkap mengikuti database siswa"
 3,27,CLARISYA ANINDITYA FATIHA RIZKA,VIII.A,Terisi,Clarisya,
 3,28,HALIM WIJAYA,VIII.C,Terisi,Halim W.,
 3,29,SULTAN GUNAWAN,VIII.C,Terisi,Sultan,
@@ -160,7 +160,7 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 3,39,RAIHAN ADITYA PRATAMA,VIII.B,Terisi,Raihan Aditya P.,
 3,40,RATU ASIH SETIANA,VIII.C,Terisi,Ratua,
 3,41,DIRA PUTRI ASYERAH SINAGA,VIII.B,Terisi,Dira Putri,
-3,42,AVIANI MARCHAHERA ROCHMALIKA,VIII.A,Perlu Dicek,Marcho,"Tulisan Marcho/Marcha, kandidat AVIANI MARCHAHERA ROCHMALIKA (VIII.A)"
+3,42,AVIANI MARCHAHERA ROCHMALIKA,VIII.A,Terisi,Marcho,Dikonfirmasi benar oleh user 28 Des 2026
 3,43,Guru,,Guru,Guru,
 3,44,Guru,,Guru,Guru,
 3,45,Guru,,Guru,Guru,
@@ -168,7 +168,7 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 3,47,ALIFHA RAHMADANTI,VIII.C,Terisi,Alifha,
 3,48,KEIKO SYANALA FISKA,VIII.C,Terisi,Keiko,
 3,49,SELLY NIRMALA PUTRI,VIII.C,Terisi,Selly,
-3,50,NAURA ZAHIRA DEWANTARA,VIII.B,Perlu Dicek,Haura Zahira,"Tulisan Haura Zahira, kandidat NAURA ZAHIRA DEWANTARA (VIII.B); HAURA RIZKYAH RAMADHANI sudah di kursi 16"
+3,50,NAURA ZAHIRA DEWANTARA,VIII.B,Terisi,Haura Zahira,Dikonfirmasi benar oleh user 28 Des 2026
 3,51,SANJU SEBASTIAN SIANTURI,VIII.C,Terisi,Sanju,
 3,52,,,Kosong,,
 3,53,YOSEPH EPMIRANDO TANEO,VIII.B,Terisi,Yoseph,
@@ -182,21 +182,21 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 4,1,Guru,,Guru,Guru,
 4,2,Guru,,Guru,Guru,
 4,3,YOGA PRATAMA,VIII.A,Terisi,Yoga,
-4,4,RAZWA ANDHIKA GUNAWAN,VIII.B,Perlu Dicek,Rama,"Tulisan sulit dibaca (Rama/Razwa), kandidat RAZWA ANDHIKA GUNAWAN (VIII.B)"
+4,4,RIZKY ADITIYA RAMADAN,VIII.A,Terisi,Rama,"Dikonfirmasi user 28 Des 2026, ejaan nama lengkap mengikuti database siswa"
 4,5,RAGIL DIMAS SAPUTRA,VIII.A,Terisi,Ragil,
 4,6,NAOMI ROMA ULY BORU HUTAGALUNG,VIII.A,Terisi,Naomi,
-4,7,ELSA NABILA,VIII.A,Perlu Dicek,Elsa H.,"Inisial belakang tidak cocok roster, kandidat ELSA NABILA (VIII.A)"
+4,7,ELSA NABILA,VIII.A,Terisi,Elsa H.,Dikonfirmasi benar oleh user 28 Des 2026
 4,8,MIA SEPTI AMBARITA,VIII.B,Terisi,Mia Septi,
 4,9,DIAN NUR PADILAH,VIII.B,Terisi,Dian,
 4,10,APRILIA,VIII.B,Terisi,Aprilia,
 4,11,HELENA IVANA LASE,VIII.A,Terisi,Helena,
 4,12,FELISA ROMA ITO SIBURIAN,VIII.A,Terisi,Felisa,
-4,13,MARISSA ANASTASYA,VIII.C,Perlu Dicek,Marisa A.,"Nama Marisa juga tertulis di kursi 47, hanya ada satu MARISSA ANASTASYA (VIII.C) di roster"
-4,14,RAISSA AISYAH HADRIANA,VIII.B,Perlu Dicek,Raisya A.,Kandidat RAISSA AISYAH HADRIANA (VIII.B) atau RAIZAH KURNIA PRATIWI (VIII.B)
+4,13,MARISSA ANASTASYA,VIII.C,Terisi,Marisa A.,"Dikonfirmasi benar oleh user 28 Des 2026, nama yang sama juga ada di kursi 47"
+4,14,RAISSA AISYAH HADRIANA,VIII.B,Terisi,Raisya A.,Dikonfirmasi benar oleh user 28 Des 2026
 4,15,ANINDYA NAYLA FIKLI,VIII.B,Terisi,Anindya,
 4,16,CINDAY TIO ULI SITOMPUL,VIII.B,Terisi,Cinday,
-4,17,Tiwi,,Perlu Dicek,Tiwi,Tidak ditemukan nama Tiwi di roster kelas VIII
-4,18,Rapu,,Perlu Dicek,Rapu,"Tulisan sulit dibaca, tidak ditemukan kandidat pasti di roster kelas VIII"
+4,17,RAIZAH KURNIA PRATIWI,VIII.B,Terisi,Tiwi,"Dikonfirmasi user 28 Des 2026, nama lengkap dari database siswa"
+4,18,RATU ASIH SETIANA,VIII.C,Terisi,Rapu,"Dikonfirmasi user 28 Des 2026, nama yang sama juga ada di Bus 3 kursi 40"
 4,19,AZZAHRA NAYLA PUTRI,VIII.C,Terisi,Zahra P.,
 4,20,QHASYA AQILLANISA,VIII.C,Terisi,Qhasya,
 4,21,MALIKHA APRILIA SETIAWAN,VIII.A,Terisi,Malikha,
@@ -207,11 +207,11 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 4,26,AGUNG YAMOGUNA GEA,VIII.C,Terisi,Agung,
 4,27,EDWIN MOELIA YUDISTIRA,VIII.A,Terisi,Edwin,
 4,28,RONALDO SAMUEL LONTORIN,VIII.C,Terisi,Ronaldo,
-4,29,CHRISTIAN NICHOLAS SETIAWAN,VIII.B,Perlu Dicek,Cristian H.,"Inisial belakang sulit dibaca, kandidat CHRISTIAN NICHOLAS SETIAWAN (VIII.B)"
+4,29,CHRISTIAN NICHOLAS SETIAWAN,VIII.B,Terisi,Cristian H.,Dikonfirmasi benar oleh user 28 Des 2026
 4,30,REHAN ADIDTIA,VIII.C,Terisi,Rehan Adid,
 4,31,NAURA ALUNA WIBAWA,VIII.C,Terisi,Naura Aluna,
 4,32,NAVIZA NAYLA ARKARNA,VIII.C,Terisi,Naviza,
-4,33,Maya,,Perlu Dicek,Maya,Tidak ditemukan nama Maya di roster kelas VIII
+4,33,INAYA AZMI ATHIFA,VIII.B,Terisi,Maya,"Dikonfirmasi user 28 Des 2026 kelas VIII.B, nama lengkap dari database siswa"
 4,34,CHELSEAFIRST MATTHEW RINI,VIII.A,Terisi,Chelsea,
 4,35,HAFIZA SHELVANA DEVA,VIII.A,Terisi,Hafiza,
 4,36,AYESHA LIYANA ZAHIRAH,VIII.B,Terisi,Ayesha,
@@ -220,16 +220,16 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 4,39,ALVIAN REVAL ALVARO,VIII.C,Terisi,Alvian P.,
 4,40,MUHAMMAD FADHIL PRATAMA,VIII.C,Terisi,M. Fadhil,
 4,41,THERESA DELYMAYA BUTAR BUTAR,VIII.C,Terisi,Theresa,
-4,42,ZAHRA ROHADATUL AISY,VIII.B,Perlu Dicek,Azzahra H.,"Tulisan sulit dibaca, kandidat ZAHRA ROHADATUL AISY (VIII.B); AZZAHRA NAYLA PUTRI sudah di kursi 19"
+4,42,AZZAHRA NAYLA PUTRI,VIII.C,Terisi,Azzahra H.,"Dikonfirmasi user 28 Des 2026, ejaan nama lengkap mengikuti database siswa, nama yang sama juga ada di kursi 19"
 4,43,ALVINO PUTRA RAGIL,VIII.B,Terisi,Alvino,
 4,44,Guru,,Guru,Guru,
 4,45,Guru,,Guru,Guru,
 4,46,REGINA DWI SYAFIRA,VIII.C,Terisi,Regina,
-4,47,MARISSA ANASTASYA,VIII.C,Perlu Dicek,Marisa,"Duplikat tulisan dengan kursi 13, hanya ada satu MARISSA ANASTASYA (VIII.C) di roster"
+4,47,MARISSA ANASTASYA,VIII.C,Terisi,Marisa,"Dikonfirmasi benar oleh user 28 Des 2026, nama yang sama juga ada di kursi 13"
 4,48,RAFAEL MARYADI,VIII.B,Terisi,Rafael M.,
 4,49,BRYAN WILSAN,VIII.B,Terisi,Bryan W.,
 4,50,NICKOLAS IMMANUEL MUNTE,VIII.B,Terisi,Nicholas,
-4,51,Cincan,,Perlu Dicek,Cincan,"Tulisan sulit dibaca, tidak ditemukan kandidat pasti di roster kelas VIII"
+4,51,STEVE SENDY PERMANA PUTRA,VIII.A,Terisi,Cincan,"Dikonfirmasi user 28 Des 2026, nama lengkap dari database siswa"
 4,52,ALZAIN GHALIB AMROE,VIII.B,Terisi,Al-zain,
 4,53,RIZKY BAYU NUGROHO,VIII.B,Terisi,Bayu,
 4,54,,,Kosong,,
@@ -242,7 +242,7 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 5,1,Guru,,Guru,Guru,
 5,2,Guru,,Guru,Guru,
 5,3,JHONES VERNANDO SIHOTANG,IX.A,Terisi,Jhones,
-5,4,SHAQUILLE ALVARO KURNIAWAN,IX.A,Perlu Dicek,Suage,"Tulisan sulit dibaca, kandidat SHAQUILLE ALVARO KURNIAWAN (IX.A)"
+5,4,SHAQUILLE ALVARO KURNIAWAN,IX.A,Terisi,Suage,Dikonfirmasi benar oleh user 28 Des 2026
 5,5,MUHAMMAD AZRIEL OKTAVIAN,IX.A,Terisi,Azriel,
 5,6,FIRDA RAFI MAHARANI,IX.B,Terisi,Firda,
 5,7,MUTHIA FINKY AULIA,IX.B,Terisi,Muthia,
@@ -250,14 +250,14 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 5,9,HALFANDRI HULU,IX.B,Terisi,Halfandri,
 5,10,RIZAL EGIYANSYAH,IX.A,Terisi,Rizal,
 5,11,MARGARETHA PRICILLYA TAMAELA,IX.B,Terisi,Prisil,
-5,12,MEISHYA SINDY,IX.A,Perlu Dicek,Mei-mei,"Tulisan sulit dibaca, kandidat MEISHYA SINDY (IX.A)"
+5,12,MEISHYA SINDY,IX.A,Terisi,Mei-mei,Dikonfirmasi benar oleh user 28 Des 2026
 5,13,INDAH SAFITRI RAMADHANI,IX.B,Terisi,Indah,
 5,14,GENDIS AUDIA MECCA,IX.A,Terisi,Gendis,
 5,15,PUTRI AURORA,IX.A,Terisi,Aurora,
 5,16,QEILA KIRAINA SILVIA,IX.B,Terisi,Qeila,
 5,17,ALTANTUYA SONET DEWI LEMBAYUNG,IX.B,Terisi,Altantuya,
 5,18,,,Kosong,,
-5,19,ALYA NUDYA ANDINI,IX.A,Perlu Dicek,Alya H.,"Inisial belakang sulit dibaca; kandidat ALYA NUDYA ANDINI (IX.A), sedangkan ASIFAH ALYA (IX.A) cocok dengan tulisan Sifa di kursi 22"
+5,19,ALYA NUDYA ANDINI,IX.A,Terisi,Alya H.,Dikonfirmasi benar oleh user 28 Des 2026
 5,20,ANINDYA PUTRI SIMANGUNGSONG,IX.B,Terisi,Anindya,
 5,21,RHEA PUTRI ASSYIFA,IX.A,Terisi,Rhea Putri A.,
 5,22,ASIFAH ALYA,IX.A,Terisi,Sifa,
@@ -280,7 +280,7 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 5,39,ALVERO NATA NAIN NAPITU,IX.A,Terisi,Alvero,
 5,40,DANIEL SIMANULLANG,IX.A,Terisi,Daniel,
 5,41,WILLY NATHANAEL J SAMOSIR,IX.B,Terisi,Willy,
-5,42,MUHAMMAD NURFADILLAH,IX.B,Perlu Dicek,Fadil,"Tulisan dicoret, kandidat MUHAMMAD NURFADILLAH (IX.B)"
+5,42,MUHAMMAD NURFADILLAH,IX.B,Terisi,Fadil,Dikonfirmasi benar oleh user 28 Des 2026
 5,43,Guru,,Guru,Guru,
 5,44,Guru,,Guru,Guru,
 5,45,Guru,,Guru,Guru,
@@ -292,10 +292,10 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 5,51,,,Kosong,,
 5,52,JUSTIN GILBERT TAN,IX.B,Terisi,Justin,
 5,53,RICARDO ATHA AUGURIUS,IX.B,Terisi,Ricardo,
-5,54,NELSEN NATHANAEL ADAM,IX.B,Perlu Dicek,Otan,"Tulisan sulit dibaca (Otan/Natan), kandidat NELSEN NATHANAEL ADAM (IX.B)"
+5,54,MIFTAHUROYAN ASHARI,IX.B,Terisi,Otan,"Dikonfirmasi user 28 Des 2026, nama lengkap dari database siswa"
 5,55,,,Kosong,,
 5,56,,,Kosong,,
 5,57,,,Kosong,,
 5,58,FELIK ADHITAMA,IX.B,Terisi,Felix,
-5,59,Hlch,,Perlu Dicek,Hlch,"Tulisan sangat sulit dibaca, tidak ditemukan kandidat pasti di roster kelas IX"
+5,59,NELSEN NATHANAEL ADAM,IX.B,Terisi,Hlch,"Dikonfirmasi user 28 Des 2026, nama lengkap dari database siswa"
 5,TL,,,Kosong,,
