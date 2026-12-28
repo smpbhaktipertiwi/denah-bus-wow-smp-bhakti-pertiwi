@@ -8,3 +8,7 @@ Petunjuk edit database Denah Bus WoW SMP Bhakti Pertiwi 2027
 7. Jangan mengubah urutan baris, jangan menghapus baris, jangan mengubah judul kolom.
 8. Perubahan di sheet ini langsung tampil di dashboard sesudah halaman murid di-refresh, tanpa deploy ulang.
 9. Jangan memasukkan NISN ke sheet ini.
+
+10. Cara yang lebih mudah: admin login lewat tombol Login Admin di dashboard, klik kursi atau TL, ubah Nama, Kelas, Status, dan Catatan, lalu tekan Simpan. Perubahan tersimpan ke tab Peserta spreadsheet ini. Murid hanya dapat melihat dan mencari nama, tidak dapat login atau mengubah data.
+11. Login admin diverifikasi server oleh Google Apps Script Web App milik akun sekolah. Kode akses admin tidak ditulis di dashboard atau GitHub. Di Script Properties Apps Script isi ADMIN_PASS_HASH berupa SHA-256 hex kode akses, TOKEN_SECRET berupa teks acak panjang, dan SPREADSHEET_ID spreadsheet ini. Deploy Web App dengan Execute as akun sekolah dan Who has access Anyone, salin URL /exec ke APPS_SCRIPT_URL di index.html, isi ID spreadsheet ke SPREADSHEET_ID di index.html, lalu push ke GitHub sekolah supaya Vercel deploy ulang.
+12. Backend admin hanya mengubah kolom Nama, Kelas, Status, dan Catatan pada baris Bus dan Kursi yang dipilih. Kolom Bus, Kursi, dan Tulisan Asli tidak diubah.
