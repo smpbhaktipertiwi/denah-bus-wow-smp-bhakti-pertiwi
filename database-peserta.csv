@@ -114,10 +114,10 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 2,53,NATASHA VANESSA ADAM,VII.B,Terisi,Natacha,
 2,54,,,Kosong,,
 2,55,,,Kosong,,
-2,56,,,Kosong,,
-2,57,,,Kosong,,
-2,58,"Mr Suheri, S.Pd.",Guru,Guru,,Guru pendamping laki laki dipindah ke belakang atas perintah user 28 Des 2026
-2,59,"Mr Andreyan Syahputra, S.Pd.",Guru,Guru,,Guru pendamping laki laki dipindah ke belakang atas perintah user 28 Des 2026
+2,56,"Mr Suheri, S.Pd.",Guru,Guru,,"Guru pendamping, digeser dari kursi 58 ke 56 atas perintah user 28 Des 2026"
+2,57,"Mr Andreyan Syahputra, S.Pd.",Guru,Guru,,"Guru pendamping, digeser dari kursi 59 ke 57 atas perintah user 28 Des 2026"
+2,58,,,Kosong,,"Dikosongkan, Mr Suheri pindah ke kursi 56 atas perintah user 28 Des 2026"
+2,59,,,Kosong,,"Dikosongkan, Mr Andreyan Syahputra pindah ke kursi 57 atas perintah user 28 Des 2026"
 2,TL,,,Kosong,,
 3,1,ACHMAD FARIS MAULANA CHAERUN,VIII.A,Terisi,A. Faris,
 3,2,LAURENTIUS PASTI JAYA GULO,VIII.A,Terisi,Pasti,
