@@ -71,6 +71,7 @@ footer{color:#93b8e8;text-align:center;margin-top:18px;font-size:.88rem}
 </select>
 <input id="cari" type="search" placeholder="Cari nama siswa, contoh: Andini">
 <button id="cetak" type="button"><i class="fa-solid fa-print"></i> Cetak denah</button>
+<button id="unduhExcel" type="button"><i class="fa-solid fa-file-excel"></i> Unduh Excel</button>
 <button id="loginAdmin" type="button"><i class="fa-solid fa-lock"></i> Login Admin</button>
 </div>
 <div id="sumber">Memuat data...</div>
@@ -308,7 +309,55 @@ $("simpanEdit").onclick=simpanEdit;
 perbaruiTombolAdmin();
 $("bus").onchange=()=>render();
 $("cari").oninput=cari;
+// Unduh Excel (.xlsx) dibuat langsung di browser, tanpa library luar.
+function crc32(bytes){
+  let tabel=crc32.tabel;
+  if(!tabel){tabel=crc32.tabel=[];for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;tabel[n]=c>>>0;}}
+  let crc=0xFFFFFFFF;
+  for(let i=0;i<bytes.length;i++)crc=tabel[(crc^bytes[i])&0xFF]^(crc>>>8);
+  return (crc^0xFFFFFFFF)>>>0;
+}
+function zipSimpan(files){
+  const enc=new TextEncoder(); const chunks=[]; const central=[]; let offset=0;
+  const u16=v=>[v&255,(v>>8)&255], u32=v=>[v&255,(v>>8)&255,(v>>16)&255,(v>>24)&255];
+  for(const f of files){
+    const nama=enc.encode(f.name), data=typeof f.data==="string"?enc.encode(f.data):f.data, crc=crc32(data);
+    const lokal=new Uint8Array([].concat(u32(0x04034b50),u16(20),u16(0x0800),u16(0),u16(0),u16(0x21),u32(crc),u32(data.length),u32(data.length),u16(nama.length),u16(0)));
+    chunks.push(lokal,nama,data);
+    central.push(new Uint8Array([].concat(u32(0x02014b50),u16(20),u16(20),u16(0x0800),u16(0),u16(0),u16(0x21),u32(crc),u32(data.length),u32(data.length),u16(nama.length),u16(0),u16(0),u16(0),u16(0),u32(0),u32(offset))),nama);
+    offset+=lokal.length+nama.length+data.length;
+  }
+  let ukuranCentral=0; central.forEach(c=>ukuranCentral+=c.length);
+  const akhir=new Uint8Array([].concat(u32(0x06054b50),u16(0),u16(0),u16(files.length),u16(files.length),u32(ukuranCentral),u32(offset),u16(0)));
+  return new Blob(chunks.concat(central,[akhir]),{type:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"});
+}
+function unduhExcel(){
+  const urutKursi=k=>k==="TL"?60:Number(k);
+  const rows=[["Nomor Bus","Nomor Kursi","Nama Siswa","Kelas"]].concat(
+    DATA.slice().sort((a,b)=>a.bus-b.bus||urutKursi(a.kursi)-urutKursi(b.kursi))
+      .map(r=>[r.bus,r.kursi==="TL"?"TL":Number(r.kursi),r.nama||"",r.kelas||""]));
+  const kolom=["A","B","C","D"];
+  const xmlRows=rows.map((r,i)=>`<row r="${i+1}">`+r.map((v,j)=>{
+    const ref=kolom[j]+(i+1), gaya=i===0?' s="1"':"";
+    return typeof v==="number"?`<c r="${ref}"${gaya}><v>${v}</v></c>`:`<c r="${ref}"${gaya} t="inlineStr"><is><t xml:space="preserve">${esc(v)}</t></is></c>`;
+  }).join("")+"</row>").join("");
+  const sheet=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols><col min="1" max="1" width="12"/><col min="2" max="2" width="13"/><col min="3" max="3" width="42"/><col min="4" max="4" width="12"/></cols><sheetData>${xmlRows}</sheetData><autoFilter ref="A1:D${rows.length}"/></worksheet>`;
+  const blob=zipSimpan([
+    {name:"[Content_Types].xml",data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>`},
+    {name:"_rels/.rels",data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`},
+    {name:"xl/workbook.xml",data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Denah Bus WoW" sheetId="1" r:id="rId1"/></sheets></workbook>`},
+    {name:"xl/_rels/workbook.xml.rels",data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`},
+    {name:"xl/styles.xml",data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" applyFont="1"/></cellXfs></styleSheet>`},
+    {name:"xl/worksheets/sheet1.xml",data:sheet}
+  ]);
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download="Denah-Duduk-Bus-WoW-2027.xlsx";
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+}
 $("cetak").onclick=()=>window.print();
+$("unduhExcel").onclick=unduhExcel;
 render(); muatSpreadsheet();
 </script>
 </body>
