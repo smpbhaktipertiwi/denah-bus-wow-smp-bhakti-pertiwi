@@ -59,8 +59,8 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 1,58,Mr Jams,Guru,Guru,,Guru pendamping laki laki dipindah ke belakang atas perintah user 28 Des 2026
 1,59,Mr Jai,Guru,Guru,,"Guru pendamping, dipindah ke belakang atas perintah user 28 Des 2026"
 1,TL,,,Kosong,,
-2,1,Ms Laila Septiani,Guru,Guru,Guru,"Guru pendamping, dipindah ke sisi Ms Mitha atas perintah user 28 Des 2026"
-2,2,"Ms Mitha Eka Yunita, S.Pd.",Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+2,1,Ms Nining,Guru,Guru,Guru,"Guru pendamping, Ms Nining dan Ms Suci pindah ke kursi 1 dan 2, tukar dengan Ms Laila dan Ms Mitha, atas perintah user 28 Des 2026"
+2,2,"Ms Suci Wulandari, S.Pd.",Guru,Guru,Guru,"Guru pendamping, Ms Nining dan Ms Suci pindah ke kursi 1 dan 2, tukar dengan Ms Laila dan Ms Mitha, atas perintah user 28 Des 2026"
 2,3,,,Kosong,,"Dikosongkan, Mr Andreyan Syahputra, S.Pd. pindah ke kursi 59 atas perintah user 28 Des 2026"
 2,4,REVAEL VERLANDIYANSYH,VII.A,Terisi,Revael V.,
 2,5,MUHAMAD RIZKY NURIDAN,VII.B,Terisi,Nuridan,
@@ -97,8 +97,8 @@ Bus,Kursi,Nama,Kelas,Status,Tulisan Asli,Catatan
 2,36,FEBRIYANTI,VII.A,Terisi,Febriyanti,
 2,37,ALIKA NAYLA PUTRI,VII.A,Terisi,Alika,
 2,38,,,Kosong,Guru,"Dikosongkan, Ms Laila Septiani pindah ke kursi 1 atas perintah user 28 Des 2026"
-2,39,Ms Nining,Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
-2,40,"Ms Suci Wulandari, S.Pd.",Guru,Guru,Guru,"Guru pendamping, diisi 28 Des 2026"
+2,39,Ms Laila Septiani,Guru,Guru,Guru,"Guru pendamping, Ms Nining dan Ms Suci pindah ke kursi 1 dan 2, tukar dengan Ms Laila dan Ms Mitha, atas perintah user 28 Des 2026"
+2,40,"Ms Mitha Eka Yunita, S.Pd.",Guru,Guru,Guru,"Guru pendamping, Ms Nining dan Ms Suci pindah ke kursi 1 dan 2, tukar dengan Ms Laila dan Ms Mitha, atas perintah user 28 Des 2026"
 2,41,ANJELI DWI APRILIYANTI,VII.A,Terisi,Anjeli,
 2,42,ALMIRA NURJANAH,VII.A,Terisi,Almira,
 2,43,AZKA ALVIANSYAH,VII.B,Terisi,,"Ditambah user 28 Des 2026, nama lengkap dari database siswa"
